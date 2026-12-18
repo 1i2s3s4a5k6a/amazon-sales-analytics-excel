@@ -15,10 +15,6 @@ The objective was to transform a large, raw transactional dataset into a structu
 The project demonstrates the practical application of Excel in data cleaning, exploratory data analysis, business intelligence, KPI development, data visualisation, and analytical reporting.
 
 ---
-
-## Dashboard Preview
-
-
 ## Dashboard Preview
 
 ### 1. Executive Dashboard
