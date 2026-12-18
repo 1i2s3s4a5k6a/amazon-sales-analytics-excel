@@ -18,32 +18,38 @@ The project demonstrates the practical application of Excel in data cleaning, ex
 
 ## Dashboard Preview
 
+
+## Dashboard Preview
+
 ### 1. Executive Dashboard
+
 Provides a consolidated overview of marketplace performance through key performance indicators, transaction trends, and business summaries.
 
-![Executive Dashboard](dashboard-screenshots/executive-dashboard.png)
+![Executive Dashboard](executive-dashboard.png)
 
 ### 2. Product Analysis Dashboard
+
 Examines product category contributions, leading SKUs, product sizes, and transaction distribution.
 
-![Product Analysis](dashboard-screenshots/product-analysis.png)
+![Product Analysis](product-analysis.png)
 
 ### 3. Geographic Analysis Dashboard
+
 Explores marketplace activity across states, regions, and cities to identify major geographic contributors.
 
-![Geographic Analysis](dashboard-screenshots/geographic-analysis.png)
+![Geographic Analysis](geographic-analysis.png)
 
 ### 4. Operations Analysis Dashboard
+
 Examines order statuses, fulfilment methods, courier status, sales channels, and other operational indicators.
 
-![Operations Analysis](dashboard-screenshots/operations-analysis.png)
+![Operations Analysis](operations-analysis.png)
 
 ### 5. Data Quality Dashboard
+
 Presents data-quality classifications, missing values, inconsistencies, and reconciliation results.
 
-![Data Quality](dashboard-screenshots/data-quality.png)
-
----
+![Data Quality](data-quality.png)
 
 ## Project Objectives
 
