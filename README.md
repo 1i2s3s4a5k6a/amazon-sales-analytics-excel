@@ -356,7 +356,7 @@ Interested in transforming raw data into meaningful insights that support better
 
 **GitHub:** [Explore My Projects](https://github.com/1i2s3s4a5k6a)
 
-**LinkedIn:** [Connect with Me](https://www.linkedin.com/)
+**LinkedIn:** [Connect with Me]([https://www.linkedin.com/](https://www.linkedin.com/in/kweku-issaka-196925213/)
 
 ---
 
